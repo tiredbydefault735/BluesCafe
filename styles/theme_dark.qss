@@ -1,0 +1,28 @@
+/* Hintergrundfarben und allgemeiner Stil */
+QWidget {
+    background-color: #2B2B2B; /* Espresso-Braun */
+}
+
+QPushButton {
+    background-color: #4A4A4A;
+    border-radius: 8px;
+    padding: 6px 12px;
+    border: none;
+    color: #EAEAEA;
+}
+
+QPushButton:hover {
+    background-color: #6B4F3B;
+    color: #FFF;
+}
+
+QPushButton:checked {
+    background-color: #A67C52;
+    color: #FFF;
+}
+
+QListWidget {
+    background-color: #2F2F2F;
+    border: none;
+    color: #EAEAEA;
+}

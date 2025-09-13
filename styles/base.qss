@@ -1,0 +1,27 @@
+/* Grundlegende Schrift und Farben */
+QWidget {
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    color: #EAEAEA;
+}
+
+QLabel {
+    font-size: 13px;
+    color: #DADADA;
+}
+
+QLineEdit, QTextEdit {
+    background-color: #3C3C3C;
+    color: #EAEAEA;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QComboBox {
+    background-color: #3C3C3C;
+    color: #EAEAEA;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 6px;
+}

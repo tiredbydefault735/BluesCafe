@@ -1,0 +1,67 @@
+/* Karten und Boxen */
+QFrame#CardWidget, QFrame#Box {
+    background-color: #3C3C3C;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #555;
+    margin: 8px;
+    transition: all 0.3s ease;
+}
+
+QFrame#CardWidget:hover, QFrame#Box:hover {
+    background-color: #5DADE2;
+    color: #FFF;
+}
+
+/* Titel und Untertitel */
+QLabel#Title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #EAEAEA;
+}
+
+QLabel#Subtitle {
+    font-size: 13px;
+    color: #AAB7B8;
+}
+
+/* Fortschrittsbalken */
+QProgressBar {
+    background-color: #444;
+    border: 1px solid #666;
+    text-align: center;
+    color: #FFF;
+    border-radius: 6px;
+    height: 20px;
+}
+
+QProgressBar::chunk {
+    background-color: #5DADE2; /* Blue Accent */
+    border-radius: 6px;
+}
+
+/* Dialoge */
+QDialog {
+    background-color: #2B2B2B;
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #444;
+}
+
+/* Tabellen */
+QTableWidget {
+    background-color: #2F2F2F;
+    border-radius: 8px;
+    gridline-color: #444;
+    color: #EAEAEA;
+}
+
+QTableWidget::item {
+    padding: 8px;
+    border-radius: 6px;
+}
+
+QTableWidget::item:selected {
+    background-color: #5DADE2;
+    color: #FFF;
+}
